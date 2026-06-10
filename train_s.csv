@@ -1,0 +1,25 @@
+Index,geohash,day,timestamp,demand,RoadType,NumberofLanes,LargeVehicles,Landmarks,Temperature,Weather
+0,qp02z1,48,0:0,0.0488042949024875,,1,Not Allowed,No,,
+1,qp02zt,48,0:0,0.1185072915415505,Residential,3,Allowed,Yes,31.104564604387004,Sunny
+2,qp08bj,48,0:0,0.0271317062001134,Residential,1,Not Allowed,No,25.91926731826868,Sunny
+3,qp08gt,48,0:0,0.0032715267668777,Residential,1,Not Allowed,No,,Rainy
+4,qp02zq,48,0:0,0.0108193962352523,Residential,1,Not Allowed,No,10.803667437719188,Rainy
+5,qp02zw,48,0:0,0.0162622793894155,Residential,2,Not Allowed,Yes,8.446025217429987,Rainy
+6,qp02zy,48,0:0,0.0422474543815316,Residential,3,Allowed,Yes,15.772408216444397,Foggy
+7,qp08by,48,0:0,0.0401354627300932,Residential,1,Not Allowed,No,2.7051432662852353,Snowy
+8,qp08gq,48,0:0,0.0010020345130475,Residential,1,Not Allowed,No,18.136898660920846,Foggy
+9,qp08gy,48,0:0,0.0039484383575523,Residential,3,Allowed,Yes,12.738208945925855,Rainy
+10,qp02zp,48,0:0,0.0177802395047849,Residential,1,Not Allowed,No,8.240079709262693,Rainy
+11,qp02zr,48,0:0,0.0890601277643069,Residential,2,Not Allowed,Yes,19.245380952519394,Sunny
+12,qp02zx,48,0:0,0.0500956084079046,Residential,3,Allowed,Yes,8.160115459038007,Rainy
+13,qp02zz,48,0:0,0.1525977123766266,Residential,1,Not Allowed,No,11.509704872334957,Rainy
+14,qp08br,48,0:0,0.0118702526315578,Residential,1,Not Allowed,No,16.33667107091718,Foggy
+15,qp08bx,48,0:0,0.0050907495014671,Residential,1,Not Allowed,No,4.696763714255914,Snowy
+16,qp08bz,48,0:0,0.0014920623887245,Residential,1,Not Allowed,No,19.266717136818052,Sunny
+17,qp08cp,48,0:0,0.0032837687608653,Residential,3,Allowed,Yes,24.318534306717417,Sunny
+18,qp08fz,48,0:0,0.0012974151672281,Residential,2,Not Allowed,Yes,-0.2484591287999116,Snowy
+19,qp08gp,48,0:0,0.0032755369177799,Residential,2,Not Allowed,Yes,7.382247826396348,Rainy
+20,qp08gr,48,0:0,0.0439728849401332,Residential,2,Not Allowed,Yes,16.500897559653527,Foggy
+21,qp08gz,48,0:0,0.0329734774128934,Residential,3,Allowed,Yes,17.745036556781237,Foggy
+22,qp03p0,48,0:0,0.0094805280613094,Residential,1,Not Allowed,No,5.375956134252942,Snowy
+23,qp03p2,48,0:0,0.0490435101474348,Residential,2,Not Allowed,Yes,26.037601246494845,Sunny
